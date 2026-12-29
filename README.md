@@ -1,5 +1,6 @@
+<h1 align="center">Ronald Hernandez</h1>
 <p align="center">
-  <img src="./assets/github_hero_banner.png" alt="Ronald Hernandez — Creative Technologist, AI Video Specialist & Senior Motion/3D Artist" width="100%" />
+  <strong>Creative Technologist · AI Video Specialist · Senior Motion Graphics &amp; 3D Artist (15+ Yrs)</strong>
 </p>
 
 <p align="center">
@@ -46,6 +47,25 @@ I am a **Creative Technologist, AI Video Specialist, and Senior Motion Graphics 
       <img src="./assets/demo_reel_3d_vfx_highlights.gif" width="100%" alt="Demo Reel 3D and VFX Highlights" /><br />
       <strong>4. 15+ Years Broadcast, Game Trailers &amp; VFX</strong><br />
       <sub><em>The Hero Submarine</em>, <em>Flokiverse</em> Unity VFX, commercial edits &amp; broadcast motion packages.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./assets/rawavaso_4in1_showcase.gif" width="100%" alt="RawaVaso 4-in-1 3D Band Tour Merch" /><br />
+      <strong>5. RawaVaso 4-in-1 — 3D Band Tour Merch</strong><br />
+      <sub>3D-engineered thermal can cooler, playable <em>charrasca/güiro</em> percussion body, dual opener &amp; articulated mascot.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./assets/claude_coded_reels_showcase.gif" width="100%" alt="Claude-Coded Programmatic Motion Reels" /><br />
+      <strong>6. Programmatic Motion Reels (Claude + SVG/FFmpeg)</strong><br />
+      <sub>Code-driven <code>feTurbulence</code> boil filters, 2D character rigs, procedural weather VFX &amp; <code>-14 LUFS</code> mastering.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="./assets/vakayoko_brand_showcase.gif" width="60%" alt="Vaka Yoko Animation and Streetwear Line" /><br />
+      <strong>7. Vaka Yoko® — Original Animation, Apparel &amp; Trilingual Book IP</strong><br />
+      <sub>Custom character/type animation, streetwear merch prints &amp; trilingual (EN/ES/FR) stop-motion promos.</sub>
     </td>
   </tr>
 </table>
