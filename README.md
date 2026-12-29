@@ -33,7 +33,7 @@ I am a **Creative Technologist, AI Video Specialist, and Senior Motion Graphics 
     <td width="50%" align="center">
       <img src="./assets/mock_proper_timelapse_vs_final.gif" width="100%" alt="Mock & Proper Timelapse vs Final Commercial" /><br />
       <strong>2. Traditional Motion Craft — Zero AI (<em>Mock &amp; Proper</em>)</strong><br />
-      <sub>5-hour Photoshop &amp; After Effects Classic 3D keyframe timelapse paired with the final 9:16 commercial.</sub>
+      <sub>5-hour Photoshop &amp; After Effects Classic 3D keyframe timelapse paired with the final 9:16 commercial. <a href="https://github.com/ronaldh19-ship-it/ai-video-case-studies/releases/tag/v1.0.0">Watch Full HD Showcase (MP4)</a></sub>
     </td>
   </tr>
   <tr>
